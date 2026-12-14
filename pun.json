@@ -1,255 +1,255 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "source": "SGR",
   "market": "PUN",
   "unit": "EUR/MWh",
-  "valueMono": 210.278069,
-  "min": 187.458365,
-  "max": 240.2,
+  "valueMono": 234.780439,
+  "min": 170.789368,
+  "max": 281.726725,
   "hours": [
     {
       "hour": 1,
-      "value": 220.8525,
+      "value": 188.069553,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     },
     {
       "hour": 2,
-      "value": 199.5275,
+      "value": 170.789368,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     },
     {
       "hour": 3,
-      "value": 196.737615,
+      "value": 179.015233,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     },
     {
       "hour": 4,
-      "value": 188.2525,
+      "value": 180.040088,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     },
     {
       "hour": 5,
-      "value": 195.748323,
+      "value": 183.968645,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     },
     {
       "hour": 6,
-      "value": 211.851625,
+      "value": 205.368285,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     },
     {
       "hour": 7,
-      "value": 218.4,
+      "value": 243.9375,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     },
     {
       "hour": 8,
-      "value": 225.039983,
-      "frameCode": "F3",
+      "value": 269.370245,
+      "frameCode": "F2",
       "frameCodeBio": "F23"
     },
     {
       "hour": 9,
-      "value": 219.254963,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 281.726725,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 10,
-      "value": 191.929743,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 270.044068,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 11,
-      "value": 196.443755,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 244.538563,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 12,
-      "value": 187.458365,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 227.199765,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 13,
-      "value": 192.002565,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 219.4175,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 14,
-      "value": 195.988608,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 227.9775,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 15,
-      "value": 217.8575,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 254.37,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 16,
-      "value": 196.25,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 264.49,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 17,
-      "value": 209.545,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 271.79,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 18,
-      "value": 233.5,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 277.1025,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 19,
-      "value": 240.2,
-      "frameCode": "F3",
-      "frameCodeBio": "F23"
+      "value": 281.14,
+      "frameCode": "F1",
+      "frameCodeBio": "F1"
     },
     {
       "hour": 20,
-      "value": 236.056488,
-      "frameCode": "F3",
+      "value": 269.6775,
+      "frameCode": "F2",
       "frameCodeBio": "F23"
     },
     {
       "hour": 21,
-      "value": 238.473378,
-      "frameCode": "F3",
+      "value": 241.05,
+      "frameCode": "F2",
       "frameCodeBio": "F23"
     },
     {
       "hour": 22,
-      "value": 218.5,
-      "frameCode": "F3",
+      "value": 238.62,
+      "frameCode": "F2",
       "frameCodeBio": "F23"
     },
     {
       "hour": 23,
-      "value": 219.190743,
-      "frameCode": "F3",
+      "value": 234.8525,
+      "frameCode": "F2",
       "frameCodeBio": "F23"
     },
     {
       "hour": 24,
-      "value": 197.6125,
+      "value": 210.175,
       "frameCode": "F3",
       "frameCodeBio": "F23"
     }
   ],
-  "averagePun": 210.278069,
+  "averagePun": 234.780439,
   "hourlyPrices": [
     {
       "hour": 1,
-      "price": 220.8525
+      "price": 188.069553
     },
     {
       "hour": 2,
-      "price": 199.5275
+      "price": 170.789368
     },
     {
       "hour": 3,
-      "price": 196.737615
+      "price": 179.015233
     },
     {
       "hour": 4,
-      "price": 188.2525
+      "price": 180.040088
     },
     {
       "hour": 5,
-      "price": 195.748323
+      "price": 183.968645
     },
     {
       "hour": 6,
-      "price": 211.851625
+      "price": 205.368285
     },
     {
       "hour": 7,
-      "price": 218.4
+      "price": 243.9375
     },
     {
       "hour": 8,
-      "price": 225.039983
+      "price": 269.370245
     },
     {
       "hour": 9,
-      "price": 219.254963
+      "price": 281.726725
     },
     {
       "hour": 10,
-      "price": 191.929743
+      "price": 270.044068
     },
     {
       "hour": 11,
-      "price": 196.443755
+      "price": 244.538563
     },
     {
       "hour": 12,
-      "price": 187.458365
+      "price": 227.199765
     },
     {
       "hour": 13,
-      "price": 192.002565
+      "price": 219.4175
     },
     {
       "hour": 14,
-      "price": 195.988608
+      "price": 227.9775
     },
     {
       "hour": 15,
-      "price": 217.8575
+      "price": 254.37
     },
     {
       "hour": 16,
-      "price": 196.25
+      "price": 264.49
     },
     {
       "hour": 17,
-      "price": 209.545
+      "price": 271.79
     },
     {
       "hour": 18,
-      "price": 233.5
+      "price": 277.1025
     },
     {
       "hour": 19,
-      "price": 240.2
+      "price": 281.14
     },
     {
       "hour": 20,
-      "price": 236.056488
+      "price": 269.6775
     },
     {
       "hour": 21,
-      "price": 238.473378
+      "price": 241.05
     },
     {
       "hour": 22,
-      "price": 218.5
+      "price": 238.62
     },
     {
       "hour": 23,
-      "price": 219.190743
+      "price": 234.8525
     },
     {
       "hour": 24,
-      "price": 197.6125
+      "price": 210.175
     }
   ],
-  "updatedAt": "2026-12-13T09:59:02.906Z"
+  "updatedAt": "2026-12-14T10:42:17.007Z"
 }
